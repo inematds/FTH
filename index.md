@@ -197,61 +197,12 @@ Além dos níveis técnicos, você pode seguir uma **trilha temática** de acord
 
 <div class="cta-final">
   <h2>Pronto para criar seu primeiro robô?</h2>
-  <p>Junte-se ao programa pioneiro de <strong>robótica humanoide</strong> no Brasil</p>
+  <p>Um programa aberto e gratuito de <strong>robótica humanoide</strong>, em português</p>
   <a href="{{ '/niveis/nivel-1' | relative_url }}" class="btn btn-large btn-primary">Iniciar Nível 1 - Gratuito →</a>
 </div>
 
 ---
 
-## 🎯 Metas para 2026
-
-<div class="stats-grid">
-  <div class="stat">
-    <div class="stat-number">1000+</div>
-    <div class="stat-label">Meta de alunos</div>
-  </div>
-  <div class="stat">
-    <div class="stat-number">300+</div>
-    <div class="stat-label">Projetos esperados</div>
-  </div>
-  <div class="stat">
-    <div class="stat-number">20+</div>
-    <div class="stat-label">Parcerias planejadas</div>
-  </div>
-  <div class="stat">
-    <div class="stat-number">10+</div>
-    <div class="stat-label">Startups a criar</div>
-  </div>
-</div>
-
----
-
-## 💬 O Que Queremos Ouvir em 2026
-
-<div class="testimonials">
-
-  <div class="testimonial">
-    <p class="testimonial-text"><strong>Nosso objetivo:</strong> Professores descobrindo que podem programar robôs e transformar suas aulas com tecnologia prática.</p>
-    <p class="testimonial-author">🎓 Trilha Educação</p>
-  </div>
-
-  <div class="testimonial">
-    <p class="testimonial-text"><strong>Nossa visão:</strong> Empreendedores criando startups de robótica e gerando oportunidades reais de negócio.</p>
-    <p class="testimonial-author">💼 Trilha Empreendedorismo</p>
-  </div>
-
-  <div class="testimonial">
-    <p class="testimonial-text"><strong>Nossa missão:</strong> Pessoas saindo do zero e alcançando carreiras em IA e robótica, mudando suas vidas.</p>
-    <p class="testimonial-author">🚀 Todas as Trilhas</p>
-  </div>
-
-</div>
-
-<p style="text-align: center; margin-top: 2rem;"><strong>🌟 Seja um dos primeiros a completar o programa e compartilhe SUA história!</strong></p>
-
----
-
 <div class="footer-cta">
-  <p>📧 <strong>Fique por dentro:</strong> Inscreva-se para receber atualizações sobre novos módulos e eventos</p>
-  <p>📱 <strong>Comunidade:</strong> Junte-se ao nosso Discord para tirar dúvidas e compartilhar projetos</p>
+  <p>💬 <strong>Dúvidas e sugestões:</strong> abra uma <a href="https://github.com/inematds/FTH/issues">issue no GitHub do FTH</a>. Tudo é gratuito e aberto.</p>
 </div>

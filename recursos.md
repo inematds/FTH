@@ -184,11 +184,8 @@ pip install ultralytics
 
 ### Comunidades
 
-#### Discord FTH (Oficial)
-- 💬 Tire dúvidas em tempo real
-- 🤝 Colabore em projetos
-- 📢 Fique por dentro de eventos
-- 🔗 [Issues no GitHub do FTH](https://github.com/inematds/FTH/issues)
+#### GitHub do FTH
+- 🐛 Dúvidas, correções e sugestões: [Issues no GitHub do FTH](https://github.com/inematds/FTH/issues)
 
 #### Reddit
 - r/robotics
@@ -333,13 +330,6 @@ pip install ultralytics
   - Ambientes de RL personalizados
   - Scripts de setup automatizado
 
-### Tutoriais em Vídeo
-- 🎥 Playlist completa no YouTube
-- 🎥 Lives semanais de dúvidas
-
-### Webinars
-- 📅 Mensal: Convidados da indústria
-- 📅 Quinzenal: Showcase de projetos de alunos
 
 ---
 

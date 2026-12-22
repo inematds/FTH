@@ -366,7 +366,7 @@ Quando você anda, seu ouvido interno sente se você está inclinando e envia si
    - As 3 partes principais (cérebro, sensores, atuadores)
    - Um exemplo legal de aplicação
 3. Grave um áudio ou vídeo da sua explicação
-4. Envie para o Discord ou formulário do curso
+4. Guarde para o seu portfólio (ou compartilhe onde quiser)
 
 **Critérios de Sucesso:**
 - [ ] Explicação clara e sem jargões técnicos
@@ -383,9 +383,8 @@ Quando você anda, seu ouvido interno sente se você está inclinando e envia si
 
 ### 📖 Leituras Complementares
 
-- **[The Rise of Humanoid Robots](https://exemplo.com)** - Artigo sobre o mercado de humanoides (10 min)
-- **[How ASIMO Works](https://exemplo.com)** - Documentação técnica da Honda (20 min)
-- **[Ethics of Humanoid Robots](https://exemplo.com)** - Reflexão sobre impactos sociais (15 min)
+- **[Academia de Humanoides: História e Evolução](https://inematds.github.io/HG1/docs/tier1/historia)** - Do WABOT ao Atlas elétrico, com fontes datadas
+- **[Academia de Humanoides: Principais Modelos](https://inematds.github.io/HG1/docs/tier1/modelos)** - Os humanoides de 2026, com fontes
 
 ### 🎥 Vídeos Recomendados
 
@@ -422,8 +421,6 @@ Antes de seguir para o Módulo 1.2, certifique-se de que:
 - [ ] Consigo explicar a diferença entre sensor e atuador
 - [ ] Entendi por que usamos simulação antes de robô real
 - [ ] Estou empolgado para o próximo módulo! 🚀
-
-**Taxa de conclusão esperada:** 90%+ dos alunos completam este módulo!
 
 ---
 

@@ -158,17 +158,6 @@ Contribuições são muito bem-vindas!
 
 ---
 
-## 📊 Metas para 2026
-
-| Métrica | Objetivo |
-|---------|----------|
-| Alunos a formar | 1.000+ |
-| Escolas parceiras | 20+ |
-| Startups a criar | 10+ |
-| Projetos comunitários | 10+ |
-
----
-
 ## 📜 Licença
 
 Este projeto é licenciado sob a [Creative Commons BY-NC-SA 4.0](LICENSE).

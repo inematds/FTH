@@ -615,7 +615,7 @@ Você agora tem um **laboratório de robótica virtual** funcionando no seu comp
 - ✅ Explorou múltiplos tipos de robôs
 
 **Estatísticas:**
-- **Valor economizado:** R$ 50.000+ (custo de um robô NAO real)
+- **Custo:** zero, porque o robô é simulado
 - **Potencial de experimentação:** ILIMITADO
 - **Riscos de acidentes:** ZERO 🎉
 

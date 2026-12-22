@@ -728,7 +728,6 @@ Assim você vê quantas vezes repetiu.
 
 ### 📖 Leituras Complementares
 
-- **[Visual Programming for Robots](https://exemplo.com)** - Artigo acadêmico (20 min)
 - **[Scratch Documentation](https://scratch.mit.edu/help)** - Guia oficial
 - **[Blockly Developer Guide](https://developers.google.com/blockly)** - Referência técnica
 
@@ -856,9 +855,7 @@ Você acabou de finalizar o **Nível 1: Explorador**!
 - ✅ Usou lógica de programação (loops, condicionais)
 
 **Impacto Real:**
-- 💰 **Valor aprendido:** Equivalente a um curso de R$ 500+
 - ⏱️ **Investimento:** 12-15 horas bem gastas
-- 🎯 **Taxa de conclusão:** Você está entre os 70% que chegam até aqui!
 
 ---
 
@@ -916,11 +913,6 @@ Próximo: Nível 2! 🚀
 
 ---
 
-### 🌟 Depoimento de Quem Completou:
-
-> "Nunca imaginei que conseguiria fazer um robô desviar de obstáculos! A programação visual foi o ponto de virada para mim. Agora estou no Nível 3 e criando IAs complexas!" - **Pedro, 19 anos, estudante**
-
-> "Como professora, o Nível 1 me deu confiança para levar robótica para minha sala de aula. Meus alunos de 10 anos ADORARAM!" - **Maria, 28 anos, professora**
 
 ---
 

@@ -153,9 +153,8 @@ O FTH é gratuito e aberto e não emite certificado. O que mostra o que você ap
 ### Aprendizado Efetivo
 
 - 🎥 Assista os vídeos, mas **pratique você mesmo**
-- 🤝 Participe das discussões no Discord
 - 🐛 Não tenha medo de errar - debugging faz parte!
-- 📝 Anote suas dúvidas e pergunte na comunidade
+- 📝 Anote suas dúvidas e pergunte numa issue no GitHub do FTH
 
 ### Equipamento
 
@@ -177,7 +176,7 @@ R: Em média 2-3 semanas, estudando 3-4 horas por semana. Mas você pode ir no s
 R: NÃO! Tudo é feito em simulação. Seu computador de casa é suficiente.
 
 **P: E se eu travar em algum exercício?**
-R: Temos 3 canais de suporte: Discord em tempo real, fórum, e vídeos de troubleshooting.
+R: Releia o módulo, procure o erro na documentação do simulador e, se continuar travado, abra uma issue no GitHub do FTH. Não há suporte em tempo real.
 
 **P: Posso pular para o Nível 2?**
 R: Não recomendamos. Cada nível constrói conhecimento do anterior. Mas se você já tem experiência, pode fazer uma avaliação diagnóstica.
@@ -186,15 +185,6 @@ R: Não recomendamos. Cada nível constrói conhecimento do anterior. Mas se voc
 
 ---
 
-## 🌟 O Que Esperamos Construir Juntos
-
-**Nosso objetivo para 2026 é criar uma comunidade vibrante de alunos que:**
-
-- 🎓 Descubram que podem aprender robótica, independente do background
-- 👨‍👩‍👧‍👦 Compartilhem o conhecimento com suas famílias e comunidades
-- 🚀 Apliquem conceitos reais de engenharia de forma prática e divertida
-
-**Queremos ouvir SEU depoimento em breve!** Seja o primeiro a completar o Nível 1 e compartilhar sua jornada.
 
 ---
 

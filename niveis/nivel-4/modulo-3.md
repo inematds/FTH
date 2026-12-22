@@ -1462,7 +1462,7 @@ Dúvidas, correções e projetos para mostrar: abra uma [issue no GitHub do FTH]
    - Contribuir com pesquisa open-source
 
 4. **🤝 Dar de Volta**
-   - Ser mentor de novos alunos FTH
+   - Ajudar quem está começando, de forma voluntária
    - Ensinar em escolas/comunidades
    - Contribuir com conteúdo do programa
 

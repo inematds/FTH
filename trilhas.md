@@ -242,21 +242,6 @@ Não precisa escolher trilha imediatamente! Comece pelo **Nível 1** e ao longo 
 
 ---
 
-## 💬 Objetivos das Trilhas para 2026
-
-### 🎓 Educação
-> **Meta:** Professores implementando robôs em salas de aula e multiplicando engajamento dos alunos com tecnologia prática.
-
-### 🤝 Social
-> **Meta:** Líderes comunitários formando jovens da periferia e gerando oportunidades reais de emprego na área.
-
-### 💼 Empreendedorismo
-> **Meta:** Empreendedores criando negócios sustentáveis com robótica e alcançando independência financeira.
-
-### 🔬 Tecnologia
-> **Meta:** Pesquisadores aplicando conhecimento de ponta e contribuindo com o avanço científico brasileiro.
-
-**📢 Esses depoimentos serão reais em 2026 - seja você um dos primeiros a contar sua história!**
 
 ---
 
