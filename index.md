@@ -13,6 +13,20 @@ title: FTH - Formação Tecnológica em Humanoides
   </div>
 </div>
 
+<div class="atualizacao-2026" style="max-width:860px;margin:2rem auto;padding:1.5rem 1.75rem;border:1px solid #fde68a;border-left:6px solid #FACC15;border-radius:10px;background:#fffbeb;color:#1f2937">
+  <p style="margin:0 0 .4rem;font-size:.85rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#854d0e">Atualização · dezembro de 2026</p>
+  <h2 style="margin:0 0 .6rem;font-size:1.5rem">A formação continua em 5 cursos novos</h2>
+  <p style="margin:0 0 .8rem">Este programa de 4 níveis foi escrito em 2025. Em outubro de 2026 a formação ganhou 5 cursos práticos, do corpo do robô à operação de um humanoide real, com o que se usa hoje:</p>
+  <ul style="margin:0 0 .8rem;padding-left:1.2rem;line-height:1.7">
+    <li><a href="https://inematds.github.io/formacao-fth-anatomia-v72/" style="color:#854d0e">FTH 0 · O corpo do humanoide: do atuador ao modelo de simulação</a></li>
+    <li><a href="https://inematds.github.io/formacao-fth-locomocao-v72/" style="color:#854d0e">FTH 1 · Ensinar a andar: locomoção por RL em simulação</a></li>
+    <li><a href="https://inematds.github.io/formacao-fth-sim2real-v72/" style="color:#854d0e">FTH 2 · Do simulador ao chão: sim-to-real em humanoides</a></li>
+    <li><a href="https://inematds.github.io/formacao-fth-corpo-inteiro-v72/" style="color:#854d0e">FTH 3 · Corpo inteiro: imitar, teleoperar e obedecer</a></li>
+    <li><a href="https://inematds.github.io/formacao-fth-operar-v72/" style="color:#854d0e">FTH 4 · Operar um humanoide real: SDK, ROS 2 e segurança</a></li>
+  </ul>
+  <p style="margin:0">Para ir além: <a href="https://inematds.github.io/vla-mastery/" style="color:#854d0e">VLA Mastery</a>, <a href="https://inematds.github.io/robotica-real2sim/guia/" style="color:#854d0e">Real2Sim</a> e o <a href="https://inematds.github.io/roadmap2027/guia/#horizonte" style="color:#854d0e">Roadmap INEMA: quando os robôs chegam ao trabalho físico (2032+)</a>.</p>
+</div>
+
 ---
 
 ## ✨ Por que FTH?

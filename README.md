@@ -4,6 +4,16 @@
 
 Programa educacional completo de robótica humanoide e inteligência artificial, acessível a todas as pessoas independente do background tecnológico.
 
+## 🆕 Atualização (dezembro de 2026)
+
+Este programa de 4 níveis foi escrito em 2025. Em outubro de 2026 a formação ganhou 5 cursos práticos:
+[FTH 0 · O corpo do humanoide](https://inematds.github.io/formacao-fth-anatomia-v72/) ·
+[FTH 1 · Ensinar a andar](https://inematds.github.io/formacao-fth-locomocao-v72/) ·
+[FTH 2 · Do simulador ao chão](https://inematds.github.io/formacao-fth-sim2real-v72/) ·
+[FTH 3 · Corpo inteiro](https://inematds.github.io/formacao-fth-corpo-inteiro-v72/) ·
+[FTH 4 · Operar um humanoide real](https://inematds.github.io/formacao-fth-operar-v72/).
+Para ir além: [VLA Mastery](https://inematds.github.io/vla-mastery/), [Real2Sim](https://inematds.github.io/robotica-real2sim/guia/) e o [Roadmap INEMA 2032+](https://inematds.github.io/roadmap2027/guia/#horizonte).
+
 ---
 
 ## 🌟 Sobre o Projeto
@@ -197,5 +207,5 @@ Este projeto é licenciado sob a [Creative Commons BY-NC-SA 4.0](LICENSE).
 
 ---
 
-**Última atualização:** 2025-10-29
+**Última atualização:** 2026-12-22 (aviso dos cursos FTH 0–4); conteúdo dos níveis de 2025-10-29
 **Versão:** 1.0.0
