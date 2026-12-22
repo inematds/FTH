@@ -913,9 +913,6 @@ Próximo: Nível 2! 🚀
 
 ---
 
-
----
-
 **Você está pronto para o próximo nível?** 🚀
 
 [→ Ir para Nível 2]({{ '/niveis/nivel-2/' | relative_url }}){: .btn .btn-large .btn-primary}
