@@ -16,9 +16,9 @@ permalink: /niveis/nivel-4/
 |------------|----------|
 | **Duração estimada** | 30-40 horas |
 | **Pré-requisitos** | Nível 3 concluído |
-| **Custo** | 💰 PREMIUM |
+| **Custo** | ✅ Gratuito |
 | **Nível de dificuldade** | ⭐⭐⭐⭐ Profissional |
-| **Certificado** | ✅ Sim + Mentoria |
+| **Portfólio** | projeto publicado |
 
 ---
 
@@ -87,16 +87,12 @@ Ao completar o Nível 4, você será capaz de:
 
 ---
 
-## 🎓 Certificado e Benefícios
+## 🎓 Portfólio
 
-- 📜 Certificado "Profissional em Robótica Humanoide"
-- 🤝 6 meses de mentoria 1:1
-- 💼 Acesso a rede de investidores
-- 🌐 Divulgação na comunidade FTH
-- 🏆 Entrada no Hall da Fama
+O FTH é gratuito e aberto e não emite certificado. O que mostra o que você aprendeu é o projeto que você constrói: publique o código no GitHub e um vídeo curto do robô funcionando no simulador.
 
 ---
 
-[→ Começar Nível 4]({{ '/niveis/nivel-4/modulo-1' | relative_url }}){: .btn .btn-premium}
+[→ Começar Nível 4]({{ '/niveis/nivel-4/modulo-1' | relative_url }}){: .btn .btn-primary}
 
 **Última atualização:** 2025-10-29

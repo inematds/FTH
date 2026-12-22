@@ -23,8 +23,8 @@ O **FTH** democratiza o acesso ao conhecimento em robótica humanoide e IA atrav
 ### Links Importantes
 
 - 🌐 **Site:** [https://inematds.github.io/FTH](https://inematds.github.io/FTH)
-- 📖 **Documentação Completa:** [PRD](docs/prd.md)
-- 💬 **Comunidade:** [Discord FTH](https://discord.gg/fth-brasil)
+- 📖 **Plano original (2025):** [PRD](docs/prd.md) — desatualizado: o FTH ficou todo gratuito e aberto, sem certificado
+- 🐛 **Dúvidas:** [Issues no GitHub](https://github.com/inematds/FTH/issues)
 - 📧 **Contato:** inematds@gmail.com
 
 ---
@@ -44,14 +44,14 @@ O **FTH** democratiza o acesso ao conhecimento em robótica humanoide e IA atrav
 - Aprendizado por Reforço introdutório
 - **Projeto:** Comportamento autônomo
 
-### 🔥 Nível 3: Desenvolvedor (50-60h) - PREMIUM
+### 🔥 Nível 3: Desenvolvedor (50-60h) - GRATUITO
 - Algoritmos avançados de RL (PPO, SAC)
 - Visão Computacional
 - Large Behavior Models (LBMs)
 - Simulação massiva
 - **Projeto:** Sistema inteligente completo
 
-### 👑 Nível 4: Profissional (30-40h) - PREMIUM
+### 👑 Nível 4: Profissional (30-40h) - GRATUITO
 - Modelos de negócio
 - Sim-to-Real transfer
 - Aplicações comerciais
@@ -84,7 +84,7 @@ Além dos níveis técnicos, escolha sua trilha de aplicação:
 1. Acesse o site: [https://inematds.github.io/FTH](https://inematds.github.io/FTH)
 2. Navegue até "Níveis"
 3. Comece pelo **Nível 1 - Gratuito**
-4. Junte-se ao [Discord](https://discord.gg/fth-brasil) para tirar dúvidas
+4. Tire dúvidas pelas [Issues no GitHub](https://github.com/inematds/FTH/issues)
 
 ---
 
@@ -197,7 +197,6 @@ Este projeto é licenciado sob a [Creative Commons BY-NC-SA 4.0](LICENSE).
 ## 📞 Contato e Suporte
 
 - 📧 Email: inematds@gmail.com
-- 💬 Discord: [Comunidade FTH](https://discord.gg/fth-brasil)
 - 🐛 Issues: [GitHub Issues](https://github.com/inematds/FTH/issues)
 - 🌐 Site: [https://inematds.github.io/FTH](https://inematds.github.io/FTH)
 

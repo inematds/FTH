@@ -1209,19 +1209,7 @@ Antes de avançar para o Módulo 4.3, certifique-se:
 
 ## 💬 Discussão e Comunidade
 
-**Participe das discussões:**
-
-💭 **Fórum do Módulo:**
-- Compartilhe seus resultados de Sim2Real
-- Discuta estratégias de domain randomization
-- Tire dúvidas sobre deployment
-
-🎤 **Live Semanal (Terça 20h):**
-- Demo de transferências bem-sucedidas
-- Q&A com especialistas em Sim2Real
-- Troubleshooting coletivo
-
-[→ Entrar na Comunidade Discord](https://discord.gg/fth-nivel4)
+Dúvidas, correções e projetos para mostrar: abra uma [issue no GitHub do FTH](https://github.com/inematds/FTH/issues). O FTH é gratuito e aberto; não há turma, live nem mentoria individual, então você estuda no seu ritmo.
 
 ---
 
@@ -1244,4 +1232,3 @@ No Módulo 4.3, você vai aprender a criar protótipos completos e aplicações 
 
 **Última atualização:** 2025-10-29
 **Autor:** Equipe FTH
-**Revisores:** 2 engenheiros de robótica + 1 especialista em Sim2Real (ex-Boston Dynamics)

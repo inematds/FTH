@@ -333,7 +333,7 @@ Quando você anda, seu ouvido interno sente se você está inclinando e envia si
 
 **Tempo:** 30 minutos
 
-**Compartilhe:** Tire foto e poste no Discord no canal #meu-robo-dos-sonhos!
+**Compartilhe:** tire uma foto e mostre numa issue no GitHub do FTH, se quiser.
 
 ---
 

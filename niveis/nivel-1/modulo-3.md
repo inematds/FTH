@@ -864,20 +864,9 @@ Você acabou de finalizar o **Nível 1: Explorador**!
 
 ### 📜 Próximos Passos:
 
-#### 1. Obtenha Seu Certificado
+#### 1. Publique o seu projeto
 
-**Como:**
-1. Complete o **Projeto Final do Nível 1**
-   - [Ver requisitos aqui]({{ '/niveis/nivel-1/' | relative_url }})
-2. Envie via formulário
-3. Receba certificado digital em 48h
-
-**Inclui:**
-- Certificado PDF personalizado
-- Badge LinkedIn
-- Acesso ao Discord exclusivo
-
----
+O FTH é gratuito e aberto e não emite certificado. Publique o projeto final no GitHub, com um vídeo curto do robô no simulador: é o seu portfólio.
 
 #### 2. Avance para o Nível 2: Criador
 

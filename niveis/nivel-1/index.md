@@ -18,7 +18,7 @@ permalink: /niveis/nivel-1/
 | **Pré-requisitos** | Nenhum! |
 | **Custo** | ✅ Gratuito |
 | **Nível de dificuldade** | ⭐ Iniciante |
-| **Certificado** | ✅ Sim |
+| **Portfólio** | projeto publicado |
 
 ---
 
@@ -136,14 +136,9 @@ Para ir além:
 
 ---
 
-## 🎓 Certificado
+## 🎓 Portfólio
 
-Após completar todos os módulos e entregar o projeto final, você receberá:
-
-- 📜 **Certificado Digital** "Explorador em Robótica Humanoide"
-- 🏆 **Badge LinkedIn** para adicionar ao seu perfil
-- 🔓 **Acesso ao Nível 2** desbloqueado
-- 🎉 **Entrada na comunidade** Discord exclusiva
+O FTH é gratuito e aberto e não emite certificado. O que mostra o que você aprendeu é o projeto que você constrói: publique o código no GitHub e um vídeo curto do robô funcionando no simulador.
 
 ---
 
@@ -217,8 +212,7 @@ R: Não recomendamos. Cada nível constrói conhecimento do anterior. Mas se voc
 
 ### Comunidade
 
-- 💬 [Discord FTH - Canal #nivel-1](https://discord.gg/fth)
-- 📱 [Grupo WhatsApp de Estudos](https://chat.whatsapp.com)
+- 💬 [Issues no GitHub do FTH](https://github.com/inematds/FTH/issues)
 
 ---
 

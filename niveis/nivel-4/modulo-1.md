@@ -947,7 +947,7 @@ Slide 5: Pedido (30s)
 
 **Prazo:** Até final do Módulo 4.1
 
-**Feedback:** Você receberá comentários escritos + 30min de mentoria 1:1 para discutir!
+**Feedback:** compare o seu trabalho com a checklist do módulo e, se quiser, mostre-o numa issue no GitHub do FTH.
 
 ---
 
@@ -1033,24 +1033,7 @@ Antes de avançar para o Módulo 4.2, certifique-se:
 
 ## 💬 Discussão e Comunidade
 
-**Participe das discussões:**
-
-💭 **Fórum do Módulo:**
-- Compartilhe seu BMC e receba feedback
-- Vote nos melhores pitches dos colegas
-- Tire dúvidas sobre precificação
-
-🎤 **Live Semanal (Quinta 20h):**
-- Q&A com empreendedores de robótica
-- Review coletivo de pitches
-- Sessão "Office Hours"
-
-🤝 **Networking:**
-- Encontre cofundadores no canal #procura-time
-- Conecte-se com investidores no #angel-investors
-- Compartilhe oportunidades no #partnerships
-
-[→ Entrar na Comunidade Discord](https://discord.gg/fth-nivel4)
+Dúvidas, correções e projetos para mostrar: abra uma [issue no GitHub do FTH](https://github.com/inematds/FTH/issues). O FTH é gratuito e aberto; não há turma, live nem mentoria individual, então você estuda no seu ritmo.
 
 ---
 
@@ -1073,4 +1056,3 @@ Agora que você tem um modelo de negócio validado, é hora de aprender a tirar 
 
 **Última atualização:** 2025-10-29
 **Autor:** Equipe FTH
-**Revisores:** 3 empreendedores de robótica + 2 investidores

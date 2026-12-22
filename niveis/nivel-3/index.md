@@ -16,9 +16,9 @@ permalink: /niveis/nivel-3/
 |------------|----------|
 | **Duração estimada** | 50-60 horas |
 | **Pré-requisitos** | Nível 2 concluído |
-| **Custo** | 💰 PREMIUM |
+| **Custo** | ✅ Gratuito |
 | **Nível de dificuldade** | ⭐⭐⭐ Avançado |
-| **Certificado** | ✅ Sim + Portfólio |
+| **Portfólio** | projeto publicado |
 
 ---
 
@@ -82,12 +82,12 @@ Ao completar o Nível 3, você será capaz de:
 
 ---
 
-## 🎓 Certificado
+## 🎓 Portfólio
 
-Certificado Digital "Desenvolvedor em Robótica Humanoide" + Portfólio Técnico
+O FTH é gratuito e aberto e não emite certificado. O que mostra o que você aprendeu é o projeto que você constrói: publique o código no GitHub e um vídeo curto do robô funcionando no simulador.
 
 ---
 
-[→ Começar Nível 3]({{ '/niveis/nivel-3/modulo-1' | relative_url }}){: .btn .btn-premium}
+[→ Começar Nível 3]({{ '/niveis/nivel-3/modulo-1' | relative_url }}){: .btn .btn-primary}
 
 **Última atualização:** 2025-10-29

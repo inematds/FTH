@@ -1169,17 +1169,12 @@ No **Nível 3: Desenvolvedor**, você vai:
 
 ---
 
-## Certificado Nível 2
+## Portfólio do Nível 2
 
-Ao concluir todos os módulos e o projeto final, você receberá:
-
-**Certificado Digital: "Criador em Robótica Humanoide"**
-- Validado pela comunidade FTH
-- Compartilhável no LinkedIn
-- Acesso ao Nível 3 desbloqueado
+O FTH é gratuito e aberto e não emite certificado. O que mostra o que você aprendeu é o projeto que você constrói: publique o código no GitHub e um vídeo curto do robô funcionando no simulador.
 
 ---
 
-**Dúvidas?** Participe da [comunidade FTH no Discord](https://discord.gg/fth-brasil) ou abra uma issue no [GitHub](https://github.com/inematds/FTH/issues).
+**Dúvidas?** Abra uma issue no [GitHub](https://github.com/inematds/FTH/issues).
 
 **Última atualização:** 2025-10-29

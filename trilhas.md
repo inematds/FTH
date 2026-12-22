@@ -108,7 +108,6 @@ Escolha um dos modelos:
 ### Conteúdo Extra
 - 💡 Canvas e pitch deck templates
 - 📊 Planilhas financeiras prontas
-- 🤝 Networking com investidores
 - 🎯 Casos de sucesso de startups
 
 [→ Explorar Trilha Empreendedorismo]({{ '/trilhas/empreendedorismo' | relative_url }}){: .btn .btn-trilha}
@@ -156,7 +155,6 @@ Escolha uma das linhas:
 ### Conteúdo Extra
 - 📚 Reading list de papers importantes
 - 🧪 Acesso a datasets e benchmarks
-- 👥 Mentoria com pesquisadores
 - 🏆 Preparação para competições (RoboCup, etc)
 
 [→ Explorar Trilha Tecnologia]({{ '/trilhas/tecnologia' | relative_url }}){: .btn .btn-trilha}
@@ -173,10 +171,9 @@ As trilhas têm **conteúdo adicional** que complementa os níveis técnicos:
 - Vídeos especializados
 - Estudos de caso
 - Materiais extras
-- Mentorias específicas
 
-### 3. Comunidade Segmentada
-Acesso a grupos exclusivos com pessoas da mesma trilha para networking e colaboração.
+### 3. No seu ritmo
+Tudo é gratuito e aberto: não há turma nem grupo fechado. Dúvidas vão para as issues no GitHub do FTH.
 
 ### 4. Projeto Final Direcionado
 Seu projeto final do Nível 4 será adaptado à trilha escolhida.
@@ -202,8 +199,7 @@ O conhecimento técnico (níveis 1-4) é o mesmo para todos. As trilhas só muda
 | **Perfil** | Professor | Líder social | Empreendedor | Engenheiro |
 | **Resultado** | Aulas práticas | Oficinas | Startup | Sistema avançado |
 | **Tempo extra** | +20h | +15h | +25h | +40h |
-| **Custo** | Gratuito | Gratuito | R$ 147 | R$ 197 |
-| **Mentoria** | Pedagogos | ONGs | Empresários | PhDs |
+| **Custo** | Gratuito | Gratuito | Gratuito | Gratuito |
 
 ---
 

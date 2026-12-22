@@ -188,7 +188,7 @@ pip install ultralytics
 - 💬 Tire dúvidas em tempo real
 - 🤝 Colabore em projetos
 - 📢 Fique por dentro de eventos
-- 🔗 [Entrar no Discord](https://discord.gg/fth-brasil)
+- 🔗 [Issues no GitHub do FTH](https://github.com/inematds/FTH/issues)
 
 #### Reddit
 - r/robotics
@@ -287,7 +287,7 @@ pip install ultralytics
 ### Kit Profissional (~R$ 10.000+)
 - ✅ Noetix Bumi ou similar
 - ✅ Workstation com GPU RTX 3080+
-- ✅ Licenças e mentorias
+- ✅ Licenças de software, se precisar
 
 ---
 
@@ -321,8 +321,7 @@ pip install ultralytics
 - Robotics Stack Exchange
 
 ### Contato Direto
-- 📧 Email: **suporte@fth.edu.br** (fictício)
-- 💬 Discord: Canal #ajuda-tecnica
+- 🐛 [Issues no GitHub do FTH](https://github.com/inematds/FTH/issues)
 
 ---
 

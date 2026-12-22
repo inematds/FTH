@@ -18,7 +18,7 @@ permalink: /niveis/nivel-2/
 | **Pré-requisitos** | Nível 1 concluído |
 | **Custo** | ✅ Gratuito |
 | **Nível de dificuldade** | ⭐⭐ Intermediário |
-| **Certificado** | ✅ Sim |
+| **Portfólio** | projeto publicado |
 
 ---
 
@@ -82,9 +82,9 @@ Ao completar o Nível 2, você será capaz de:
 
 ---
 
-## 🎓 Certificado
+## 🎓 Portfólio
 
-Certificado Digital "Criador em Robótica Humanoide" + Acesso ao Nível 3
+O FTH é gratuito e aberto e não emite certificado. O que mostra o que você aprendeu é o projeto que você constrói: publique o código no GitHub e um vídeo curto do robô funcionando no simulador.
 
 ---
 

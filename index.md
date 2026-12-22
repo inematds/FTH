@@ -47,7 +47,7 @@ title: FTH - Formação Tecnológica em Humanoides
   <div class="benefit-card">
     <div class="benefit-icon">🆓</div>
     <h3>Acesso Gratuito</h3>
-    <p>Níveis 1 e 2 completamente gratuitos com simuladores open-source</p>
+    <p>Todos os níveis gratuitos, com simuladores open-source</p>
   </div>
 
   <div class="benefit-card">
@@ -58,14 +58,14 @@ title: FTH - Formação Tecnológica em Humanoides
 
   <div class="benefit-card">
     <div class="benefit-icon">🤝</div>
-    <h3>Comunidade Ativa</h3>
-    <p>Aprenda junto com centenas de outros entusiastas</p>
+    <h3>Aberto a Contribuições</h3>
+    <p>Dúvidas e melhorias pelo GitHub do projeto</p>
   </div>
 
   <div class="benefit-card">
     <div class="benefit-icon">🚀</div>
-    <h3>Certificação</h3>
-    <p>Certificados reconhecidos ao completar cada nível</p>
+    <h3>Código Aberto</h3>
+    <p>Todo o conteúdo no GitHub, licença MIT</p>
   </div>
 </div>
 
@@ -119,7 +119,7 @@ title: FTH - Formação Tecnológica em Humanoides
         <span class="nivel-icon">🔥</span>
         <h3>Nível 3: Desenvolvedor</h3>
       </div>
-      <span class="nivel-badge premium">Premium</span>
+      <span class="nivel-badge gratuito">Gratuito</span>
     </div>
     <span class="nivel-duracao">50-60 horas</span>
     <p class="nivel-descricao">Domine Inteligência Artificial. Ensine robôs a aprenderem novas tarefas sozinhos com RL e LBMs.</p>
@@ -138,7 +138,7 @@ title: FTH - Formação Tecnológica em Humanoides
         <span class="nivel-icon">👑</span>
         <h3>Nível 4: Profissional</h3>
       </div>
-      <span class="nivel-badge premium">Premium</span>
+      <span class="nivel-badge gratuito">Gratuito</span>
     </div>
     <span class="nivel-duracao">30-40 horas</span>
     <p class="nivel-descricao">Transforme conhecimento em negócio. Crie startups, soluções para empresas ou projetos educacionais.</p>

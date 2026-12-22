@@ -98,7 +98,7 @@ Aplicar conceitos e desenvolver **raciocínio lógico e técnico**. Você vai pr
 
 **Duração:** 50-60 horas
 **Pré-requisitos:** Nível 2 concluído
-**Status:** 💎 Premium (R$ 97)
+**Status:** ✅ Gratuito
 
 ### 🎯 Objetivo
 Entender e aplicar **técnicas avançadas de aprendizado de máquina e IA**. Você vai dominar algoritmos state-of-the-art.
@@ -136,7 +136,7 @@ Entender e aplicar **técnicas avançadas de aprendizado de máquina e IA**. Voc
 - Reage a estímulos do ambiente real
 - Transferência sim-to-real (se hardware disponível)
 
-[→ Começar Nível 3]({{ '/niveis/nivel-3' | relative_url }}){: .btn .btn-premium}
+[→ Começar Nível 3]({{ '/niveis/nivel-3' | relative_url }}){: .btn .btn-primary}
 
 ---
 
@@ -144,7 +144,7 @@ Entender e aplicar **técnicas avançadas de aprendizado de máquina e IA**. Voc
 
 **Duração:** 30-40 horas
 **Pré-requisitos:** Nível 3 concluído
-**Status:** 💎 Premium (R$ 97)
+**Status:** ✅ Gratuito
 
 ### 🎯 Objetivo
 Transformar o conhecimento técnico em **oportunidades econômicas e sociais**. Crie seu próprio negócio ou projeto aplicado.
@@ -184,7 +184,7 @@ Escolha uma das opções:
 3. **Social:** Oficina comunitária + documentação completa
 4. **Pesquisa:** Paper técnico + sistema avançado
 
-[→ Começar Nível 4]({{ '/niveis/nivel-4' | relative_url }}){: .btn .btn-premium}
+[→ Começar Nível 4]({{ '/niveis/nivel-4' | relative_url }}){: .btn .btn-primary}
 
 ---
 
@@ -198,18 +198,13 @@ Escolha uma das opções:
 | **IA/ML** | Conceitos básicos | RL introdutório | RL avançado + CV | LBMs + aplicações |
 | **Hardware** | Só simulação | Só simulação | Simulação | Simulação + Real |
 | **Projeto** | Robô que anda | Comportamento autônomo | Sistema inteligente | Negócio/Aplicação |
-| **Custo** | ✅ Gratuito | ✅ Gratuito | 💎 R$ 97 | 💎 R$ 97 |
-| **Certificado** | ✅ Sim | ✅ Sim | ✅ Sim | ✅ Sim |
+| **Custo** | ✅ Gratuito | ✅ Gratuito | ✅ Gratuito | ✅ Gratuito |
 
 ---
 
-## 🎓 Certificação
+## 🎓 Portfólio
 
-Ao completar cada nível, você recebe:
-- ✅ **Certificado Digital** com código verificável
-- ✅ **Badge LinkedIn** para adicionar ao perfil
-- ✅ **Acesso ao próximo nível**
-- ✅ **Entrada na comunidade exclusiva** (Discord)
+O FTH é gratuito e aberto e não emite certificado. O que mostra o que você aprendeu é o projeto que você constrói: publique o código no GitHub e um vídeo curto do robô funcionando no simulador.
 
 ---
 
@@ -234,8 +229,8 @@ R: Não nos primeiros 3 níveis. Usamos simuladores gratuitos. Hardware é opcio
 **P: Quanto tempo leva para completar tudo?**
 R: Em média 4-6 meses estudando 3-4 horas por semana. Você vai no seu ritmo!
 
-**P: Os certificados são reconhecidos?**
-R: Sim! São certificados oficiais do programa FTH, reconhecidos por empresas parceiras.
+**P: Recebo certificado?**
+R: Não. O FTH é gratuito e aberto e não emite certificado; o seu portfólio é o projeto que você publica.
 
 **P: Posso pular níveis?**
 R: Não recomendamos. Cada nível constrói conhecimento do anterior. Mas se você já tem experiência, pode fazer uma avaliação diagnóstica.

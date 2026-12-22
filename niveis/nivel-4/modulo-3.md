@@ -1355,10 +1355,7 @@ graph TD
 
 **Prazo:** 4 semanas após início do Módulo 4.3
 
-**Feedback:** Você receberá:
-- Avaliação escrita detalhada
-- 1h de mentoria 1:1
-- Carta de recomendação (se nota > 8.5)
+**Feedback:** compare o seu projeto com a checklist do módulo e, se quiser, mostre-o numa issue no GitHub do FTH.
 
 ---
 
@@ -1429,42 +1426,17 @@ Antes de finalizar o Nível 4, certifique-se:
 
 ---
 
-## 🎓 Certificação
+## 🎓 Portfólio
 
 **Parabéns! Você completou o Nível 4!**
 
-Ao finalizar todos os requisitos, você receberá:
-
-- 📜 **Certificado "Profissional em Robótica Humanoide"**
-- 🏆 **Badge LinkedIn Verificado**
-- 🤝 **6 meses de mentoria 1:1 (1h/mês)**
-- 💼 **Acesso à rede de investidores e parceiros**
-- 🌟 **Entrada no Hall da Fama FTH**
-- 📣 **Divulgação do seu projeto na comunidade**
-- 💌 **Carta de recomendação (se nota > 8.5)**
+Publique o seu projeto no GitHub, com um vídeo curto dele funcionando: é o seu portfólio. O FTH é gratuito e aberto e não emite certificado.
 
 ---
 
 ## 💬 Discussão e Comunidade
 
-**Participe das discussões:**
-
-💭 **Fórum do Módulo:**
-- Compartilhe seu protótipo
-- Receba feedback da comunidade
-- Ajude outros alunos
-
-🎤 **Live Semanal (Quinta 20h):**
-- Apresentações de projetos finais
-- Q&A com empreendedores de robótica
-- Networking com investidores
-
-🤝 **Eventos Presenciais:**
-- Demo Day trimestral (SP, RJ, BH)
-- Hackathons de robótica
-- Visitas a labs e empresas
-
-[→ Entrar na Comunidade Discord](https://discord.gg/fth-nivel4)
+Dúvidas, correções e projetos para mostrar: abra uma [issue no GitHub do FTH](https://github.com/inematds/FTH/issues). O FTH é gratuito e aberto; não há turma, live nem mentoria individual, então você estuda no seu ritmo.
 
 ---
 
@@ -1510,7 +1482,6 @@ Sua opinião é fundamental para evolução do programa!
 
 **Última atualização:** 2025-10-29
 **Autor:** Equipe FTH
-**Revisores:** 2 empreendedores de robótica + 1 product manager + 1 investidor
 
 ---
 

@@ -57,9 +57,9 @@ Opções de negócio:
 
 ---
 
-## 🎓 Certificado
+## 🎓 Portfólio
 
-"Empreendedor em Robótica Humanoide"
+O FTH é gratuito e aberto e não emite certificado. O que mostra o que você aprendeu é o projeto que você constrói: publique o código no GitHub e um vídeo curto do robô funcionando no simulador.
 
 ---
 

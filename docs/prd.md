@@ -1,3 +1,5 @@
+> **Aviso (dezembro de 2026):** este é o plano original de 2025. Os preços, certificados, mentorias e metas daqui não valem: o FTH é todo gratuito e de código aberto (licença MIT) e não emite certificado.
+
 # Product Requirements Document (PRD)
 # Programa FTH - Formação Tecnológica em Humanoides
 

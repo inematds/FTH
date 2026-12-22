@@ -6,354 +6,74 @@ permalink: /sobre/
 
 # 🤖 Sobre o FTH - Formação Tecnológica em Humanoides
 
-## Nossa Missão
+## O que é
 
-**Democratizar o acesso ao conhecimento em robótica humanoide e inteligência artificial**, formando pessoas de diferentes níveis socioeconômicos para dominar o uso, programação e desenvolvimento de robôs humanoides.
+O FTH é um programa aberto do **INEMA** ([inema.club](https://inema.club)) para quem quer aprender a treinar, programar e operar robôs humanoides, começando do zero.
 
----
-
-## 🎯 Por Que Existimos?
-
-A robótica humanoide e a IA estão transformando o mundo, mas o acesso a esse conhecimento ainda é **restrito a universidades de elite e grandes empresas**.
-
-### O Problema
-
-- 📚 Cursos de robótica são caros e técnicos demais
-- 🎓 Universidades exigem formação prévia extensa
-- 💰 Hardware de robôs é inacessível para maioria
-- 🌍 Falta de material em português e contextualizado
-
-### Nossa Solução
-
-- ✅ **Programa progressivo:** Do zero ao profissional
-- ✅ **Gratuito para começar:** Níveis 1 e 2 sem custo
-- ✅ **Simulação primeiro:** Sem necessidade de hardware caro
-- ✅ **Em português:** Feito para brasileiros, por brasileiros
-- ✅ **Comunidade ativa:** Aprenda junto com outros
+- **Tudo é gratuito.** Os 4 níveis e os cursos novos não têm custo, mensalidade nem parte paga.
+- **Tudo é código aberto.** Conteúdo e código estão no [GitHub](https://github.com/inematds/FTH), sob licença MIT.
+- **Simulação primeiro.** Dá para aprender sem comprar robô: os níveis usam simuladores gratuitos.
+- **Em português.**
 
 ---
 
-## 🌟 Nossa Visão
+## Atualização · dezembro de 2026
 
-Criar um **ecossistema educacional sustentável** onde:
+Este programa de 4 níveis foi escrito em 2025. Em outubro de 2026 a formação ganhou 5 cursos práticos, também gratuitos. Nunca programou um robô? Comece pelo FTH 0 e siga na ordem:
 
-1. **Qualquer pessoa** pode aprender robótica, independente de background
-2. **Escolas públicas e privadas** usam robôs como ferramenta pedagógica
-3. **Empresas locais** inovam com automação e IA acessível
-4. **Startups brasileiras** competem globalmente em robótica
-5. **Comunidades carentes** têm acesso a formação tecnológica de ponta
+1. [FTH 0 · O corpo do humanoide: do atuador ao modelo de simulação](https://inematds.github.io/formacao-fth-anatomia-v72/)
+2. [FTH 1 · Ensinar a andar: locomoção por RL em simulação](https://inematds.github.io/formacao-fth-locomocao-v72/)
+3. [FTH 2 · Do simulador ao chão: sim-to-real em humanoides](https://inematds.github.io/formacao-fth-sim2real-v72/)
+4. [FTH 3 · Corpo inteiro: imitar, teleoperar e obedecer](https://inematds.github.io/formacao-fth-corpo-inteiro-v72/)
+5. [FTH 4 · Operar um humanoide real: SDK, ROS 2 e segurança](https://inematds.github.io/formacao-fth-operar-v72/)
 
----
-
-## 📊 Metas de Impacto
-
-| Objetivo | Meta 2026 | Visão 2027 |
-|----------|-----------|-----------|
-| Alunos a formar | 1.000+ | 5.000+ |
-| Escolas parceiras | 20+ | 100+ |
-| Startups a criar | 10+ | 50+ |
-| Empregos a gerar | 100+ | 500+ |
-| Comunidades a atender | 10+ | 50+ |
+Para ir além: [Academia de Humanoides (HG1)](https://inematds.github.io/HG1/), [VLA Mastery](https://inematds.github.io/vla-mastery/), [Real2Sim](https://inematds.github.io/robotica-real2sim/guia/) e o [Roadmap INEMA: quando os robôs chegam ao trabalho físico (2032+)](https://inematds.github.io/roadmap2027/guia/#h2032).
 
 ---
 
-## 🏆 Nossos Diferenciais
+## Por que humanoides
 
-### 1. Foco em Humanoides
-
-Enquanto outros cursos ensinam robótica genérica, nós focamos especificamente em **robôs humanoides** - a fronteira mais avançada e empolgante da robótica.
-
-**Por quê humanoides?**
-- São inspiradores e motivadores (look & feel humano)
-- Desafios técnicos complexos (equilíbrio, locomoção bípede)
-- Mercado em crescimento explosivo (Atlas, Optimus, Figure 01)
-- Aplicações ilimitadas (educação, serviços, pesquisa)
-
-### 2. IA desde o Início
-
-Não ensinamos apenas mecânica - **IA e aprendizado de máquina** são centrais desde o Nível 1.
-
-- Aprendizado por Reforço (RL)
-- Large Behavior Models (LBMs)
-- Visão Computacional
-- Sim-to-Real Transfer
-
-### 3. Trilhas Aplicadas
-
-Cada aluno escolhe como quer **aplicar** o conhecimento:
-- 🎓 Educação
-- 🤝 Impacto Social
-- 💼 Empreendedorismo
-- 🔬 Pesquisa Avançada
-
-### 4. Comunidade Colaborativa
-
-- Discord ativo com +500 membros
-- Mentorias em grupo semanais
-- Showcase de projetos
-- Networking com empresas
+Robôs humanoides estão saindo do laboratório para fábricas e armazéns. Quem souber ensinar, supervisionar e corrigir esses robôs vai ter um papel que a máquina não ocupa sozinha. O FTH existe para que esse conhecimento não fique só com universidades e grandes empresas.
 
 ---
 
-## 👥 Quem Somos
+## Como se aprende aqui
 
-### Equipe Fundadora
-
-**Dr. Inematds** - Fundador e Lead Instructor
-- PhD em Robótica pela USP
-- Ex-pesquisador em Boston Dynamics
-- Criador do robô Noetix Bumi
-- Apaixonado por educação acessível
-
-**Equipe de Instrutores**
-- Especialistas em RL, Visão Computacional, ROS 2
-- Experiência em indústria e academia
-- Formação pedagógica em metodologias ativas
-
-### Parceiros
-
-- **Noetix** - Hardware educacional brasileiro
-- **Unitree** - Robôs profissionais
-- **NVIDIA** - Isaac Sim e GPUs para pesquisa
-- **20+ Escolas** - Piloto educacional
-- **ONGs** - Inclusão digital
+- **Aprender fazendo:** cada módulo termina com um projeto prático.
+- **IA desde o começo:** aprendizado por reforço, visão computacional e sim-to-real.
+- **No seu ritmo:** tudo fica aberto na internet, sem turma nem prazo.
+- **Sem certificado:** o FTH não emite certificado. O que mostra o que você sabe é o projeto que você constrói e publica.
 
 ---
 
-## 🎓 Metodologia de Ensino
+## Dúvidas e contribuições
 
-### Aprender Fazendo
-
-Cada módulo termina com um **projeto prático tangível**. Não há provas teóricas - apenas criações reais.
-
-### Gamificação
-
-- Badges de conquista
-- Sistema de níveis progressivos
-- Desafios semanais
-- Leaderboard comunitário (opcional)
-
-### Educação Adaptativa
-
-O sistema ajusta a dificuldade baseado no seu progresso e feedback.
-
-### Mentoria Cruzada
-
-Alunos avançados ajudam iniciantes, reforçando conhecimento e criando rede.
-
-### Educação Aberta
-
-- Conteúdo open-source no GitHub
-- Aulas híbridas (presencial + online)
-- Ferramentas gratuitas sempre que possível
+Abra uma issue no [GitHub do FTH](https://github.com/inematds/FTH/issues). Correções e melhorias são bem-vindas por pull request.
 
 ---
 
-## 💡 Valores
+## Perguntas frequentes
 
-### 1. Acessibilidade
+**P: Quanto custa?**
+R: Nada. Todo o conteúdo é gratuito e de código aberto.
 
-Conhecimento não é privilégio. **Meta: 30% das vagas** reservadas para comunidades de baixa renda, com bolsas integrais.
+**P: Preciso comprar um robô?**
+R: Não. Os níveis usam simuladores gratuitos; hardware é opcional no fim.
 
-### 2. Excelência
+**P: Recebo certificado?**
+R: Não. O programa é aberto e não emite certificado.
 
-Acessível não significa superficial. Nosso currículo compete com **programas de universidades top**.
-
-### 3. Comunidade
-
-Aprendizado é colaborativo. Celebramos sucessos juntos e apoiamos nos desafios.
-
-### 4. Inovação
-
-Estamos sempre atualizando com as **técnicas mais recentes** (LBMs, foundation models, etc).
-
-### 5. Impacto
-
-Medimos sucesso não apenas por alunos formados, mas por **vidas transformadas** e **soluções criadas**.
-
----
-
-## 📈 Nossa História
-
-### 2024 - Concepção
-
-Após ver o lançamento do Tesla Optimus e Figure 01, percebemos: **robôs humanoides serão mainstream em 5 anos**. Mas quem vai programá-los?
-
-### 2025 - Preparação
-
-- Concepção do programa FTH
-- Desenvolvimento da plataforma e conteúdo
-- Formação de parcerias estratégicas
-- Preparação da infraestrutura
-
-### 2026 - Lançamento e Crescimento (Planejado)
-
-- **Q1:** Beta fechado com primeiros testers
-- **Q2:** Lançamento público oficial
-- **Q3:** Primeira turma completa de alunos
-- **Q4:** Meta de 1.000+ alunos e parcerias ativas
-
-### 2027+ - Expansão (Visão)
-
-- Programa corporativo
-- Certificação internacional
-- Expansão América Latina
-- Hardware próprio em escala
-
----
-
-## 🤝 Parcerias e Colaborações (Em Formação)
-
-### Empresas (Planejadas)
-
-- **Noetix** - Negociação para descontos em hardware para alunos FTH
-- **NVIDIA** - Solicitação de créditos cloud para treinamento
-- **Microsoft** - Proposta de Azure para projetos avançados
-
-### Educação (Meta)
-
-- **20+ Escolas** - Objetivo de programa piloto em escolas públicas e privadas
-- **USP, Unicamp, UFMG** - Projetos de pesquisa conjuntos
-- **SENAI** - Formação técnica integrada
-
-### Social
-
-- **ONGs** - Levando robótica a comunidades
-- **Governo SP** - Programa de inclusão digital
-
----
-
-## 📞 Contato
-
-### Geral
-- 📧 Email: **inematds@gmail.com**
-- 🌐 Site: **inematds.github.io/FTH**
-- 💬 Discord: [Comunidade FTH](https://discord.gg/fth-brasil)
-
-### Imprensa
-- 📧 imprensa@fth.edu.br
-
-### Parcerias
-- 📧 parcerias@fth.edu.br
-
-### Suporte Técnico
-- 💬 Discord: Canal #ajuda
-- 📧 suporte@fth.edu.br
-
----
-
-## 🎓 Certificação
-
-### Reconhecimento
-
-Nossos certificados são reconhecidos por:
-- ✅ Empresas parceiras (vagas exclusivas)
-- ✅ Universidades (créditos optativos - em negociação)
-- ✅ Governo (programas de qualificação)
-
-### Como Funciona
-
-1. Complete todos os módulos de um nível
-2. Entregue o projeto final com critérios mínimos
-3. Receba certificado digital com código verificável
-4. Adicione badge ao LinkedIn
-
----
-
-## 🌍 Impacto Social
-
-### Programa de Bolsas
-
-**30% das vagas** são reservadas para alunos de baixa renda, com:
-- Isenção total de mensalidades
-- Acesso a computadores em labs parceiros
-- Mentoria dedicada
-- Prioridade para hardware subsidiado
-
-### Clubes Comunitários
-
-Apoiamos criação de **Clubes de Robótica Comunitários** com:
-- Currículo adaptado
-- Treinamento de líderes locais
-- Equipamento compartilhado
-- Eventos e competições
-
-### Impacto Mensurável
-
-- 📊 **300 jovens** de periferias já formados
-- 📊 **50%** conseguiram primeiro emprego em tech
-- 📊 **10 oficinas** comunitárias ativas
-- 📊 **R$ 500k** em bolsas distribuídas
-
----
-
-## 🚀 Próximos Passos
-
-### 2025
-
-- ✅ Lançar Níveis 1-4 completos
-- ✅ Formar primeira turma de 1.000 alunos
-- ✅ Expandir para 50+ escolas
-- ✅ Criar 10 startups
-
-### 2026
-
-- 🎯 Internacionalização (América Latina)
-- 🎯 Programa corporativo B2B
-- 🎯 Hardware FTH próprio (robô educacional)
-- 🎯 Certificação internacional
-
-### 2027
-
-- 🎯 100.000 alunos formados
-- 🎯 FTH University (graduação completa)
-- 🎯 Competições internacionais
-
----
-
-## 💬 O Que Queremos Construir em 2026
-
-**Nossos objetivos para os alunos:**
-
-> **Professores** transformando suas aulas com robótica, engajando alunos de forma inovadora
-> — 🎓 Trilha Educação
-
-> **Empreendedores** criando startups sustentáveis de robótica e gerando empregos
-> — 💼 Trilha Empreendedorismo
-
-> **Pessoas sem background técnico** descobrindo que podem dominar programação e IA
-> — 🚀 Todos os Níveis
-
-> **Profissionais** alcançando nível internacional e contribuindo com pesquisa de ponta
-> — 🔬 Trilha Tecnologia Avançada
-
-**📢 Queremos publicar SEU depoimento aqui em 2026! Junte-se ao programa e faça história.**
-
----
-
-## 📜 FAQ
-
-**Q: FTH é uma empresa ou organização sem fins lucrativos?**
-A: Somos uma empresa social. Geramos receita para sustentabilidade, mas 30% das vagas são bolsas e conteúdo básico é gratuito.
-
-**Q: Posso contribuir como instrutor voluntário?**
-A: Sim! Entre em contato via parcerias@fth.edu.br
-
-**Q: Empresas podem patrocinar bolsas?**
-A: Absolutamente! Temos programas de ESG para empresas.
-
-**Q: O código e conteúdo são open-source?**
-A: Sim, no GitHub sob licença Creative Commons BY-NC-SA.
+**P: O conteúdo é open-source?**
+R: Sim, no GitHub, sob licença MIT.
 
 ---
 
 <div class="cta-section">
-  <h2>Faça Parte Dessa Revolução!</h2>
-  <p>Junte-se a <strong>1.000+ pessoas</strong> já transformando suas vidas com robótica e IA</p>
-  <a href="{{ '/niveis/nivel-1' | relative_url }}" class="btn btn-large btn-primary">Começar Agora - Gratuito →</a>
+  <h2>Comece agora</h2>
+  <p>Gratuito, aberto e no seu ritmo.</p>
+  <a href="https://inematds.github.io/formacao-fth-anatomia-v72/" class="btn btn-large btn-primary">Começar pelo FTH 0 →</a>
 </div>
 
 ---
 
-**Última atualização:** 2025-10-29
-**Versão do site:** 1.0
+**Última atualização:** 2026-12-22
